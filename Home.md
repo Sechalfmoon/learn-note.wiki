@@ -1,0 +1,5 @@
+## **# 创建代码仓库**
+首先配置一下身份，这样在提交代码的时候Git就可以知道是谁提交的了。打开Git Bash，输入下面的命令
+
+git config -global user.name "Andy"
+git config -global user.email "glp664186796@gmail.com"
